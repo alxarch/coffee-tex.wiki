@@ -45,3 +45,19 @@ From `\radical`
 From `\underline`
 
 ### VCENT
+
+
+## Styles
+
+`C` stands for current style
+`C'` stands for current style's "cramped" version
+
+`D` > `D'` > `T` > `T'` > `S` > `S'` > `SS` > `SS'`
+
+### `D` and `D'` Display
+
+### `T` and `T'` Text
+
+### `S` and `S'` Script
+
+### `SS` and `SS'` Scriptscript
