@@ -1,10 +1,12 @@
 ## Font metrics
 
-
 ### σ<sub>1-22</sub>
 
 Symbol fonts (family 2)
 
+#### σ<sub>5</sub>
+
+Font's `x_height`
 
 ### ξ<sub>1-13</sub>
 
